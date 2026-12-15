@@ -1,29 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
+
 <head>
-    <link rel="stylesheet" href="reset.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="style.css">
     <title>Студенческий клуб "Закалка"</title>
 </head>
-<body>
-    <header class="header">
-        <!-- Шапка  сайта-->
-        <a href="index.html" class="logo">Закалка</a>
-        <div class="header-button">
-            <a href="">Рассписание</a>
-            <a href="">Тема</a>
-        </div>
-    </header>
-    <main class="body">
-        <div class="hero-block">
-            <h1>Студенческий клуб "Закалка"</h1>
-            <h2>описание</h2>
-        </div>
-        <div class="about-club">
-            <h2>О клубе</h2>
-            <p>https://prod.liveshare.vsengsaas.visualstudio.com/join?FEBE32C18E70E56B32D8B88355A62902E223</p>
-        </div>
-    </main>
-</body>
+
+    <body>
+        
+        <header class="header">
+            <!-- Шапка  сайта -->
+            <a href="index.html" class="logo">Закалка</a>
+            <div class="header-button">
+                <a href="schedule.html">Рассписание</a>
+                <a href="">Тема</a>
+            </div>
+        </header>
+
+        <main class="body">
+            <!-- Тело сайта -->
+            <div class="hero-block">
+                <h1>Студенческий клуб "Закалка"</h1>
+                <h3>описание</h3>
+                <a href="">Вступить в клуб</a>
+                <a href="">Узнать больше</a>
+            </div>
+            <section>
+                <div class="about-club">
+                    <h2>О клубе</h2>
+                    <p>описание</p>
+                </div>
+            </section>
+            <!--Карточки-->
+            <div class="event-card-ksdf">
+                <!-- Карточка 1 -->
+                <a href="" class="event-card">
+                    <img src="image.png" alt="">
+                    <p>про что мп</p>
+                </a>
+                <!-- Карточка 2 -->
+                <a href="" class="event-card">
+                    <img src="image.png" alt="">
+                    <p>про что мп</p>
+                </a>
+                <!-- Карточка 3 -->
+                <a href="" class="event-card">
+                    <img src="image.png" alt="">
+                    <p>про что мп</p>
+                </a>
+                <!-- Карточка 4 -->
+                <a href="" class="event-card">
+                    <img src="image.png" alt="">
+                    <p>про что мп</p>
+                </a>
+                <!-- Карточка 5 -->
+                <a href="" class="event-card">
+                    <img src="image.png" alt="">
+                    <p>про что мп</p>
+                </a>
+                <!-- Карточка 6 -->    
+                <a href="" class="event-card">
+                    <img src="image.png" alt="">
+                    <p>про что мп</p>
+                </a>
+            </div>
+            <!-- Форма обратной связи -->
+            <div class="feedback-form">
+                <h3>Подайте заявку на вступление</h3>
+                <div class="form-group">
+                    <label for="user-name">Фамилия *</label>
+                    <input 
+                        type="text"
+                        id="user-name"
+                        name="name"
+                        required
+                        placeholder="Имя"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="user-surname">Фамилия *</label>
+                    <input 
+                        type="text"
+                        id="user-surname"
+                        name="surname"
+                        required
+                        placeholder="Фамилия"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="user-email">Email *</label>
+                    <input 
+                        type="email"
+                        id="user-email"
+                        name="email"
+                        required
+                        placeholder="student@email.com"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="user-phone">Телефон *</label>
+                    <input 
+                        type="tel"
+                        id="user-phone"
+                        name="phone"
+                        required
+                        pattern="\+7[0-9]{10}"
+                        placeholder="+79991234567"    
+                    >
+                </div>
+            </div>
+            <div class="">
+                <h3>Где находится сам клуб?</h3>
+                <p></p>
+                <h3>Какое расписание у клуба?</h3>
+                <p></p>
+                <h3>Как записаться в клуб?</h3>
+                <p></p>
+                <h3>Сколько людей в клубе?</h3>
+                <p></p>
+                <h3>Является ли клуб бесплатным?</h3>
+                <p></p>
+                <h3>Со скольки лет можно в него вступить?</h3>
+                <p></p>
+            </div>
+        </main>
+        <footer>
+
+        </footer>
+    </body>
 </html>
